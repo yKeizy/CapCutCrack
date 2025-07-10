@@ -1,0 +1,6 @@
+﻿  CapCutCrack.cpp
+  Generating code
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+  All 875 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  CapCutCrack.vcxproj -> C:\Users\Tim\Documents\Github repositories\CapCutCrack\x64\Release\CapCutCrack.exe
