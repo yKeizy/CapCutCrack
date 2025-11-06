@@ -1,0 +1,27 @@
+# Core dependencies
+numpy>=1.21.0
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+
+# OCR
+easyocr>=1.6.0
+pillow>=9.0.0
+
+# Video processing
+ffmpeg-python>=0.2.0
+
+# Web interface
+streamlit>=1.25.0
+
+# Utilities
+pathlib>=1.0.1
+tqdm>=4.65.0
+
+# Optional: GPU support
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# Note: ffmpeg must be installed separately on your system
+# Ubuntu/Debian: sudo apt-get install ffmpeg
+# macOS: brew install ffmpeg
+# Windows: Download from https://ffmpeg.org/download.html
